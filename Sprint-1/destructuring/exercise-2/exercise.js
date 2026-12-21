@@ -70,3 +70,17 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+
+for (const students of hogwarts){
+  const {firstName,lastName,house} = students
+  if (house==="Gryffindor"){
+    console.log(`${firstName} ${lastName}`)
+  }
+
+}
+
+for (const teachers of hogwarts){
+  const {firstName,lastName,pet,occupation} = teachers
+  if (occupation==="Teacher" & pet!=null)
+    console.log(`The only professor with a pet is ${firstName} ${lastName}`)
+}
