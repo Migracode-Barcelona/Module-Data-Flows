@@ -70,3 +70,17 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+
+
+
+
+let houseOfGryffindor = hogwarts.filter(({ house }) => house === "Gryffindor");
+let gryffindorNames = houseOfGryffindor.map(({ firstName, lastName}) => `${firstName} ${lastName}` );
+
+console.log(gryffindorNames);
+
+let teacherNames = hogwarts.filter(({occupation}) => occupation === "Teacher");
+let teachersWithPets = teacherNames.filter(({occupation, pet}) => occupation === "Teacher" && pet !== null);
+let  theTeacherWithPet= teachersWithPets.map(({ firstName, lastName}) => `${firstName} ${lastName}` );
+console.log(theTeacherWithPet);
+
